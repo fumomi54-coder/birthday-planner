@@ -1,1 +1,200 @@
-[]
+[
+  {
+    "done": true,
+    "id": "f197ddc6-4bf1-47ba-a607-9407d8e1946a",
+    "name": "Аренда лофта Галерея Ретро Лофт",
+    "section": 4,
+    "note": "",
+    "planned": null,
+    "actual": 40000
+  },
+  {
+    "done": false,
+    "id": "978b1a70-637c-43bf-bec2-486f2a2c7f62",
+    "name": "Аренда комплекта столовых приборов",
+    "section": 4,
+    "note": "Бокал, вилка, нож, тарелка, стакан",
+    "planned": null,
+    "actual": 1950
+  },
+  {
+    "done": false,
+    "id": "fadf209d-8cfd-44bd-96e4-ba43323bf327",
+    "name": "Просмотр локации 10.12 в 20:00",
+    "section": 4,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "6dad9337-03ee-4daa-8e5b-fbe075a0a629",
+    "name": "Салфетки",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "0763bbf5-612c-47c2-b216-050a86fe4807",
+    "name": "Одноразовые стаканы под сок",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "6bd5a424-5017-46d3-ab69-21e8b19dd4f7",
+    "name": "Гирлянда \"Это моя вечеринка\"",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "f1ba4f87-8819-4e92-b854-b8abdbc070c5",
+    "name": "Шары-цифры - 27",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "db4c0640-2b48-4d21-a571-95a0c2a3b801",
+    "name": "Аренда Instax",
+    "section": 0,
+    "note": "Залог 10тр\nhttps://retrocam.ru/collections/arenda/products/arenda-fujifilm-instax-sq6",
+    "planned": null,
+    "actual": 1990
+  },
+  {
+    "done": false,
+    "id": "2917a0b7-0624-4068-aa3a-28998feff85c",
+    "name": "Купить картриджи для Instax",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "6265d3d4-7f15-4c89-abd0-3c430912c625",
+    "name": "Свечи на торт",
+    "section": 0,
+    "note": "https://www.wildberries.ru/catalog/1433898366/detail.aspx?size=2143383107",
+    "planned": null,
+    "actual": 190
+  },
+  {
+    "done": false,
+    "id": "ab56aa38-efed-4d81-8127-712e34deb25c",
+    "name": "Своя игра - подготовить и протестировать",
+    "section": 3,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "8b9f8a99-292f-430d-8e2e-449d3a0ac6ad",
+    "name": "Уитни Хьюстон",
+    "section": 3,
+    "note": "Подготовить кастрюлю и половник",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "de064a87-a082-4f84-9509-e9fa2469e8ac",
+    "name": "Собрать плейлист на вечер",
+    "section": 3,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "36f89b85-2b5b-467a-916d-1050f4cb5c53",
+    "name": "Угадай пропущенное слово в песне - подготовить плейлист",
+    "section": 3,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "c7ed9363-d291-43ae-a852-1b2a2efb3c92",
+    "name": "Продумать призы",
+    "section": 3,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "d7d710dc-b711-4fa7-b43b-32157bb0cc52",
+    "name": "Поднос для торта",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "d5cc25ba-a4cf-4039-a338-c414e6211bb9",
+    "name": "Рюмки для Лимончелло",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "341b7dfd-f507-4ddb-b247-4df6ee25dd16",
+    "name": "Коктейльное меню",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "9c3104bc-2205-4051-a5bd-b2b47a8c95b2",
+    "name": "Табличка Enter fee",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "401e015d-ab62-45ff-bb8d-07a754a8d5aa",
+    "name": "Маркер бокала",
+    "section": 0,
+    "note": "Бумага, маркер, ножницы\n",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "fc0bb4c6-7f9a-4b39-a812-5cd5ce0b630c",
+    "name": "Взять пленочный фотоаппарат",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "2a1d2b54-e271-49f2-a4bd-385db894da88",
+    "name": "Купить трубочки для коктейлей",
+    "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  }
+]

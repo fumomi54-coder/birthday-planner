@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Беллини",
+    "servings": null,
+    "ingredients": [
+      {
+        "name": "Пюре Monin персик",
+        "price": 1380,
+        "url": "https://ligabarshop.ru/products/cbr-05033404",
+        "size": null,
+        "dose": null,
+        "unit": "мл"
+      },
+      {
+        "name": "Просекко",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "мл"
+      },
+      {
+        "name": "Лёд",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "г"
+      }
+    ]
+  },
+  {
+    "name": "Banana Old Fashioned",
+    "servings": null,
+    "ingredients": [
+      {
+        "name": "Виски Jim Beam",
+        "price": 0,
+        "size": null,
+        "dose": null,
+        "unit": "мл"
+      },
+      {
+        "name": "Лёд",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "г"
+      },
+      {
+        "name": "Сироп банановый Royal Cane",
+        "price": 600,
+        "url": "https://ligabarshop.ru/products/sirop-royal-cane-banan-steklo-1-l",
+        "size": 1000,
+        "dose": null,
+        "unit": "мл"
+      }
+    ]
+  }
+]

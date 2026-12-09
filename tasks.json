@@ -5,7 +5,6 @@
     "name": "Аренда лофта Галерея Ретро Лофт",
     "section": 4,
     "note": "",
-    "planned": null,
     "actual": 40000
   },
   {
@@ -14,7 +13,6 @@
     "name": "Аренда комплекта столовых приборов",
     "section": 4,
     "note": "Бокал, вилка, нож, тарелка, стакан",
-    "planned": null,
     "actual": 1950
   },
   {
@@ -23,7 +21,6 @@
     "name": "Просмотр локации 10.12 в 20:00",
     "section": 4,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -32,7 +29,6 @@
     "name": "Салфетки",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -41,7 +37,6 @@
     "name": "Одноразовые стаканы под сок",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -50,8 +45,7 @@
     "name": "Гирлянда \"Это моя вечеринка\"",
     "section": 0,
     "note": "",
-    "planned": null,
-    "actual": null
+    "actual": 467
   },
   {
     "done": true,
@@ -59,8 +53,7 @@
     "name": "Шары-цифры - 27",
     "section": 0,
     "note": "",
-    "planned": null,
-    "actual": null
+    "actual": 276
   },
   {
     "done": false,
@@ -68,7 +61,6 @@
     "name": "Аренда Instax",
     "section": 0,
     "note": "Залог 10тр\nhttps://retrocam.ru/collections/arenda/products/arenda-fujifilm-instax-sq6",
-    "planned": null,
     "actual": 1990
   },
   {
@@ -77,7 +69,6 @@
     "name": "Купить картриджи для Instax",
     "section": 0,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -86,7 +77,6 @@
     "name": "Свечи на торт",
     "section": 0,
     "note": "https://www.wildberries.ru/catalog/1433898366/detail.aspx?size=2143383107",
-    "planned": null,
     "actual": 190
   },
   {
@@ -95,7 +85,6 @@
     "name": "Своя игра - подготовить и протестировать",
     "section": 3,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -104,7 +93,6 @@
     "name": "Уитни Хьюстон",
     "section": 3,
     "note": "Подготовить кастрюлю и половник",
-    "planned": null,
     "actual": null
   },
   {
@@ -113,7 +101,6 @@
     "name": "Собрать плейлист на вечер",
     "section": 3,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -122,7 +109,6 @@
     "name": "Угадай пропущенное слово в песне - подготовить плейлист",
     "section": 3,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -131,7 +117,6 @@
     "name": "Продумать призы",
     "section": 3,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -140,7 +125,6 @@
     "name": "Поднос для торта",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -149,7 +133,6 @@
     "name": "Рюмки для Лимончелло",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -158,7 +141,6 @@
     "name": "Коктейльное меню",
     "section": 0,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -167,7 +149,6 @@
     "name": "Табличка Enter fee",
     "section": 0,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -176,7 +157,6 @@
     "name": "Взять пленочный фотоаппарат",
     "section": 0,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -185,7 +165,6 @@
     "name": "Купить трубочки для коктейлей",
     "section": 0,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -194,7 +173,6 @@
     "name": "Виноград",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -203,7 +181,6 @@
     "name": "Сыр Бри/Камамбер",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -212,7 +189,6 @@
     "name": "Сыр копченый / косичка",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -221,7 +197,6 @@
     "name": "Маслины",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -230,7 +205,6 @@
     "name": "Роллы и суши Тануки",
     "section": 1,
     "note": "https://tanukifamily.ru/tanuki/product/megahit-set/?utm_referrer=https%3A%2F%2Fwww.google.com%2F",
-    "planned": null,
     "actual": 5240
   },
   {
@@ -239,7 +213,6 @@
     "name": "Чеддер",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -248,7 +221,6 @@
     "name": "Дорблю",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -257,7 +229,6 @@
     "name": "Вода без газа",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -266,7 +237,6 @@
     "name": "Фета",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -275,7 +245,6 @@
     "name": "шпажки",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   },
   {
@@ -284,7 +253,6 @@
     "name": "Пицца ДОДО",
     "section": 1,
     "note": "",
-    "planned": null,
     "actual": null
   }
 ]

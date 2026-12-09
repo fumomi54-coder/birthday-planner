@@ -45,7 +45,7 @@
     "actual": null
   },
   {
-    "done": false,
+    "done": true,
     "id": "6bd5a424-5017-46d3-ab69-21e8b19dd4f7",
     "name": "Гирлянда \"Это моя вечеринка\"",
     "section": 0,
@@ -54,7 +54,7 @@
     "actual": null
   },
   {
-    "done": false,
+    "done": true,
     "id": "f1ba4f87-8819-4e92-b854-b8abdbc070c5",
     "name": "Шары-цифры - 27",
     "section": 0,
@@ -172,15 +172,6 @@
   },
   {
     "done": false,
-    "id": "401e015d-ab62-45ff-bb8d-07a754a8d5aa",
-    "name": "Маркер бокала",
-    "section": 0,
-    "note": "Бумага, маркер, ножницы\n",
-    "planned": null,
-    "actual": null
-  },
-  {
-    "done": false,
     "id": "fc0bb4c6-7f9a-4b39-a812-5cd5ce0b630c",
     "name": "Взять пленочный фотоаппарат",
     "section": 0,
@@ -193,6 +184,105 @@
     "id": "2a1d2b54-e271-49f2-a4bd-385db894da88",
     "name": "Купить трубочки для коктейлей",
     "section": 0,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "6aef2e70-e9cd-4283-8aed-67dc5a80c638",
+    "name": "Виноград",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "e513a660-5b3a-40d8-b9d0-69acee61738e",
+    "name": "Сыр Бри/Камамбер",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "5817efd2-4205-48f7-9328-47d3d23b3c6d",
+    "name": "Сыр копченый / косичка",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "6f157bdf-2e93-41e5-81ed-4d6c1b6ba44b",
+    "name": "Маслины",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "b5509944-4da1-4840-9b58-3a59515d9a1a",
+    "name": "Роллы и суши Тануки",
+    "section": 1,
+    "note": "https://tanukifamily.ru/tanuki/product/megahit-set/?utm_referrer=https%3A%2F%2Fwww.google.com%2F",
+    "planned": null,
+    "actual": 5240
+  },
+  {
+    "done": false,
+    "id": "f6395835-8eca-4ae8-9eb4-bb47521ca84a",
+    "name": "Чеддер",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "e1fb4e74-12c7-4dcd-8a16-1787cf2a148c",
+    "name": "Дорблю",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "e9391518-0cea-4282-8ad0-108c2af16dac",
+    "name": "Вода без газа",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "d3c4bfcb-dc2b-4237-92c4-b320170072c5",
+    "name": "Фета",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "554dbc6d-f789-436a-9456-84dd03714ee4",
+    "name": "шпажки",
+    "section": 1,
+    "note": "",
+    "planned": null,
+    "actual": null
+  },
+  {
+    "done": false,
+    "id": "cf9d38dc-995f-4701-977d-e741c0a45d34",
+    "name": "Пицца ДОДО",
+    "section": 1,
     "note": "",
     "planned": null,
     "actual": null

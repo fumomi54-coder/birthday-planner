@@ -54,5 +54,40 @@
         "unit": "мл"
       }
     ]
+  },
+  {
+    "name": "Коктейль №3 · Пало Санто — Манго — Ваниль",
+    "servings": null,
+    "ingredients": [
+      {
+        "name": "Ром",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "мл"
+      },
+      {
+        "name": "Кордиал Пало Санто — Манго — Ваниль",
+        "price": 968,
+        "url": "https://www.ozon.ru/product/osnova-dlya-napitkov-palo-santo-mango-vanil-drink-supply-essential-kordial-1733919723/",
+        "size": null,
+        "dose": null,
+        "unit": "мл"
+      },
+      {
+        "name": "Белое сухое вино",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "мл"
+      },
+      {
+        "name": "Лёд",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "г"
+      }
+    ]
   }
 ]

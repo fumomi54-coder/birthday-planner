@@ -1,16 +1,8 @@
 [
   {
-    "name": "Беллини",
+    "name": "Purple Rain",
     "servings": null,
     "ingredients": [
-      {
-        "name": "Пюре Monin персик",
-        "price": 1380,
-        "url": "https://ligabarshop.ru/products/cbr-05033404",
-        "size": null,
-        "dose": null,
-        "unit": "мл"
-      },
       {
         "name": "Просекко",
         "price": null,
@@ -19,11 +11,11 @@
         "unit": "мл"
       },
       {
-        "name": "Лёд",
+        "name": "Кордиал — выбрать",
         "price": null,
         "size": null,
         "dose": null,
-        "unit": "г"
+        "unit": "мл"
       }
     ]
   },
@@ -32,10 +24,32 @@
     "servings": null,
     "ingredients": [
       {
-        "name": "Виски Jim Beam",
+        "name": "Виски Jim Beam (бурбон)",
         "price": 0,
         "size": null,
-        "dose": null,
+        "dose": 30,
+        "unit": "мл"
+      },
+      {
+        "name": "Сироп банановый Royal Cane",
+        "price": 600,
+        "size": 1000,
+        "dose": 7.5,
+        "unit": "мл",
+        "url": "https://ligabarshop.ru/products/sirop-royal-cane-banan-steklo-1-l"
+      },
+      {
+        "name": "Пряный чайный концентрат",
+        "price": null,
+        "size": null,
+        "dose": 5,
+        "unit": "мл"
+      },
+      {
+        "name": "Содовая",
+        "price": null,
+        "size": null,
+        "dose": 40,
         "unit": "мл"
       },
       {
@@ -46,39 +60,92 @@
         "unit": "г"
       },
       {
-        "name": "Сироп банановый Royal Cane",
-        "price": 600,
-        "url": "https://ligabarshop.ru/products/sirop-royal-cane-banan-steklo-1-l",
-        "size": 1000,
+        "name": "Сушёный банан",
+        "price": null,
+        "size": null,
         "dose": null,
-        "unit": "мл"
+        "unit": "г"
       }
     ]
   },
   {
-    "name": "Коктейль №3 · Пало Санто — Манго — Ваниль",
+    "name": "Tropical Rum",
     "servings": null,
     "ingredients": [
       {
-        "name": "Ром",
+        "name": "Светлый ром",
         "price": null,
         "size": null,
-        "dose": null,
+        "dose": 25,
         "unit": "мл"
       },
       {
-        "name": "Кордиал Пало Санто — Манго — Ваниль",
-        "price": 968,
-        "url": "https://www.ozon.ru/product/osnova-dlya-napitkov-palo-santo-mango-vanil-drink-supply-essential-kordial-1733919723/",
+        "name": "Кордиал Манго / Маракуйя / Кокос",
+        "price": null,
         "size": null,
-        "dose": null,
+        "dose": 30,
         "unit": "мл"
       },
       {
         "name": "Белое сухое вино",
         "price": null,
         "size": null,
+        "dose": 80,
+        "unit": "мл"
+      },
+      {
+        "name": "Содовая",
+        "price": null,
+        "size": null,
+        "dose": 30,
+        "unit": "мл"
+      },
+      {
+        "name": "Лёд",
+        "price": null,
+        "size": null,
         "dose": null,
+        "unit": "г"
+      },
+      {
+        "name": "Сушёное манго",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "г"
+      },
+      {
+        "name": "Кокосовые чипсы",
+        "price": null,
+        "size": null,
+        "dose": null,
+        "unit": "г"
+      }
+    ]
+  },
+  {
+    "name": "Cuba Libre",
+    "servings": null,
+    "ingredients": [
+      {
+        "name": "Светлый ром",
+        "price": null,
+        "size": null,
+        "dose": 40,
+        "unit": "мл"
+      },
+      {
+        "name": "Кола",
+        "price": null,
+        "size": null,
+        "dose": 120,
+        "unit": "мл"
+      },
+      {
+        "name": "Сок лайма",
+        "price": null,
+        "size": null,
+        "dose": 10,
         "unit": "мл"
       },
       {

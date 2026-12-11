@@ -16,7 +16,7 @@
     "actual": 1950
   },
   {
-    "done": false,
+    "done": true,
     "id": "fadf209d-8cfd-44bd-96e4-ba43323bf327",
     "name": "Просмотр локации 10.12 в 20:00",
     "section": 4,
@@ -128,7 +128,7 @@
     "actual": null
   },
   {
-    "done": false,
+    "done": true,
     "id": "d5cc25ba-a4cf-4039-a338-c414e6211bb9",
     "name": "Рюмки для Лимончелло",
     "section": 1,

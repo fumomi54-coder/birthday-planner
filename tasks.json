@@ -66,10 +66,10 @@
   {
     "done": false,
     "id": "2917a0b7-0624-4068-aa3a-28998feff85c",
-    "name": "Купить картриджи для Instax",
+    "name": "Купить картриджи для Instax 20 снимков",
     "section": 0,
     "note": "",
-    "actual": null
+    "actual": 2800
   },
   {
     "done": false,
@@ -288,7 +288,7 @@
     "actual": 2400
   },
   {
-    "done": false,
+    "done": true,
     "id": "0238d29c-29c7-4b95-8608-775da437c41c",
     "name": "Ликер Marcati Limoncello 0,7 л -  1 шт.",
     "section": 2,

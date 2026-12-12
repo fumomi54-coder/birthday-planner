@@ -35,45 +35,27 @@
     "servings": null,
     "ingredients": [
       {
-        "name": "Виски Jim Beam (бурбон)",
-        "price": 0,
-        "size": null,
-        "dose": 30,
-        "unit": "мл"
-      },
-      {
-        "name": "Сироп банановый Royal Cane",
-        "price": 600,
-        "size": 1000,
-        "dose": 7.5,
-        "unit": "мл",
-        "url": "https://ligabarshop.ru/products/sirop-royal-cane-banan-steklo-1-l"
-      },
-      {
-        "name": "Пряный чайный концентрат",
-        "price": null,
-        "size": null,
-        "dose": 5,
-        "unit": "мл"
-      },
-      {
-        "name": "Содовая",
-        "price": null,
-        "size": null,
+        "name": "Бурбон",
         "dose": 40,
         "unit": "мл"
       },
       {
-        "name": "Лёд",
-        "price": null,
-        "size": null,
-        "dose": null,
-        "unit": "г"
+        "name": "Банановый сироп",
+        "dose": 10,
+        "unit": "мл"
       },
       {
-        "name": "Сушёный банан",
-        "price": null,
-        "size": null,
+        "name": "Крепкий чёрный чай",
+        "dose": 15,
+        "unit": "мл"
+      },
+      {
+        "name": "Содовая",
+        "dose": 30,
+        "unit": "мл"
+      },
+      {
+        "name": "Лёд",
         "dose": null,
         "unit": "г"
       }

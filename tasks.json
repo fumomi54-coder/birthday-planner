@@ -254,5 +254,45 @@
     "section": 1,
     "note": "",
     "actual": null
+  },
+  {
+    "done": false,
+    "id": "59a489d4-2339-47fc-8014-d1b2e87db9e4",
+    "name": "Ром Havana Club Anejo 3 года 0,7 л - 2 шт.",
+    "section": 2,
+    "note": "",
+    "actual": 2800
+  },
+  {
+    "done": false,
+    "id": "30e30283-2f6e-46ff-9e48-5bdff5c083b4",
+    "name": "Jim Beam 2 шт",
+    "section": 2,
+    "note": "",
+    "actual": 0
+  },
+  {
+    "done": false,
+    "id": "3a49beb7-2108-4398-a422-8c3be6f2b2bf",
+    "name": "Вино игристое Montelvini Prosecco белое сухое 0,75 л - 4 шт.",
+    "section": 2,
+    "note": "",
+    "actual": 4487
+  },
+  {
+    "done": false,
+    "id": "20736c92-061f-4ff1-b371-d788b9ecbcd7",
+    "name": "Вино белое полусухое Вина Германии Riesling Rheinhessen Feinherb 0,75 - 3 шт.",
+    "section": 2,
+    "note": "",
+    "actual": 2400
+  },
+  {
+    "done": false,
+    "id": "0238d29c-29c7-4b95-8608-775da437c41c",
+    "name": "Ликер Marcati Limoncello 0,7 л -  1 шт.",
+    "section": 2,
+    "note": "",
+    "actual": 1600
   }
 ]

@@ -6,27 +6,32 @@
       {
         "name": "Просекко",
         "dose": 120,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 11
       },
       {
         "name": "Кордиал Васильки-Черёмуха-Голубика",
         "dose": 20,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Лёд",
         "dose": null,
-        "unit": "г"
+        "unit": "г",
+        "abv": 0
       },
       {
         "name": "Подача: цветок василька",
         "dose": null,
-        "unit": ""
+        "unit": "",
+        "abv": 0
       },
       {
         "name": "Подача: шпажка с голубикой",
         "dose": null,
-        "unit": ""
+        "unit": "",
+        "abv": 0
       }
     ]
   },
@@ -37,27 +42,32 @@
       {
         "name": "Бурбон",
         "dose": 40,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 40
       },
       {
         "name": "Банановый сироп",
         "dose": 10,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Крепкий чёрный чай",
         "dose": 15,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Содовая",
         "dose": 30,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Лёд",
         "dose": null,
-        "unit": "г"
+        "unit": "г",
+        "abv": 0
       }
     ]
   },
@@ -66,53 +76,28 @@
     "servings": null,
     "ingredients": [
       {
-        "name": "Светлый ром",
-        "price": null,
-        "size": null,
-        "dose": 25,
-        "unit": "мл"
+        "name": "Ром",
+        "dose": 35,
+        "unit": "мл",
+        "abv": 40
       },
       {
-        "name": "Кордиал Манго / Маракуйя / Кокос",
-        "price": null,
-        "size": null,
+        "name": "Кордиал",
         "dose": 30,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Белое сухое вино",
-        "price": null,
-        "size": null,
-        "dose": 80,
-        "unit": "мл"
+        "dose": 20,
+        "unit": "мл",
+        "abv": 12
       },
       {
         "name": "Содовая",
-        "price": null,
-        "size": null,
-        "dose": 30,
-        "unit": "мл"
-      },
-      {
-        "name": "Лёд",
-        "price": null,
-        "size": null,
-        "dose": null,
-        "unit": "г"
-      },
-      {
-        "name": "Сушёное манго",
-        "price": null,
-        "size": null,
-        "dose": null,
-        "unit": "г"
-      },
-      {
-        "name": "Кокосовые чипсы",
-        "price": null,
-        "size": null,
-        "dose": null,
-        "unit": "г"
+        "dose": 60,
+        "unit": "мл",
+        "abv": 0
       }
     ]
   },
@@ -123,22 +108,26 @@
       {
         "name": "Светлый ром Havana Club 3 Años",
         "dose": 50,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 40
       },
       {
         "name": "Coca-Cola",
         "dose": 120,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Свежевыжатый сок лайма",
         "dose": 10,
-        "unit": "мл"
+        "unit": "мл",
+        "abv": 0
       },
       {
         "name": "Лёд",
         "dose": null,
-        "unit": "г"
+        "unit": "г",
+        "abv": 0
       }
     ]
   }

@@ -5,17 +5,28 @@
     "ingredients": [
       {
         "name": "Просекко",
-        "price": null,
-        "size": null,
-        "dose": null,
+        "dose": 120,
         "unit": "мл"
       },
       {
-        "name": "Кордиал — выбрать",
-        "price": null,
-        "size": null,
-        "dose": null,
+        "name": "Кордиал Васильки-Черёмуха-Голубика",
+        "dose": 20,
         "unit": "мл"
+      },
+      {
+        "name": "Лёд",
+        "dose": null,
+        "unit": "г"
+      },
+      {
+        "name": "Подача: цветок василька",
+        "dose": null,
+        "unit": ""
+      },
+      {
+        "name": "Подача: шпажка с голубикой",
+        "dose": null,
+        "unit": ""
       }
     ]
   },

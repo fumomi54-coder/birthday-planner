@@ -121,30 +121,22 @@
     "servings": null,
     "ingredients": [
       {
-        "name": "Светлый ром",
-        "price": null,
-        "size": null,
-        "dose": 40,
+        "name": "Светлый ром Havana Club 3 Años",
+        "dose": 50,
         "unit": "мл"
       },
       {
-        "name": "Кола",
-        "price": null,
-        "size": null,
+        "name": "Coca-Cola",
         "dose": 120,
         "unit": "мл"
       },
       {
-        "name": "Сок лайма",
-        "price": null,
-        "size": null,
+        "name": "Свежевыжатый сок лайма",
         "dose": 10,
         "unit": "мл"
       },
       {
         "name": "Лёд",
-        "price": null,
-        "size": null,
         "dose": null,
         "unit": "г"
       }
